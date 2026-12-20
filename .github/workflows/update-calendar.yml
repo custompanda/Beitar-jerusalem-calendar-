@@ -1,0 +1,35 @@
+name: Update calendar
+
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-calendar
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Generate feed
+        run: python3 generate_calendar.py beitar-jerusalem.ics
+      - name: Commit if changed
+        run: |
+          if [ -n "$(git status --porcelain beitar-jerusalem.ics)" ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add beitar-jerusalem.ics
+            git commit -m "Update calendar feed"
+            git push
+          else
+            echo "No changes"
+          fi
