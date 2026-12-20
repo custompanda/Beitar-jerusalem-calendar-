@@ -21,6 +21,8 @@ CAL_NAME = "Beitar Jerusalem"
 MATCH_LENGTH = timedelta(hours=2)
 ALERT = "-P2D"  # 2 days before kick-off
 REFRESH = "PT6H"
+COLOR_HEX = "#FFD700"  # yellow
+COLOR_NAME = "gold"
 USER_AGENT = (
     "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 "
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
@@ -133,6 +135,9 @@ def build_calendar(fixtures):
         "METHOD:PUBLISH",
         f"X-WR-CALNAME:{CAL_NAME}",
         "X-WR-TIMEZONE:Asia/Jerusalem",
+        # Colour hints: honoured by some clients (macOS, Google); iOS may ignore them.
+        f"X-APPLE-CALENDAR-COLOR:{COLOR_HEX}",
+        f"COLOR:{COLOR_NAME}",
         f"REFRESH-INTERVAL;VALUE=DURATION:{REFRESH}",
         f"X-PUBLISHED-TTL:{REFRESH}",
     ]
