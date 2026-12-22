@@ -1,0 +1,414 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//beitar-jerusalem-calendar//FotMob//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Beitar Jerusalem
+X-WR-TIMEZONE:Asia/Jerusalem
+X-APPLE-CALENDAR-COLOR:#FFD700
+COLOR:gold
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:fotmob-5923033@beitar-jerusalem-calendar
+DTSTAMP:20260718T173000Z
+DTSTART:20260718T173000Z
+DTEND:20260718T193000Z
+SUMMARY:Beitar Jerusalem vs Hapoel Tel Aviv
+DESCRIPTION:Toto Cup UEFA Qualifiers Match\nFinal score: Beitar Jerusalem 2
+  - 2 Hapoel Tel Aviv\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-h
+ apoel-tel-aviv/2saieg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Hapoel Tel Aviv
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-5789188@beitar-jerusalem-calendar
+DTSTAMP:20260723T163000Z
+DTSTART:20260723T163000Z
+DTEND:20260723T183000Z
+SUMMARY:AEK Larnaca vs Beitar Jerusalem
+DESCRIPTION:Conference League Qualification\nFinal score: AEK Larnaca 0 - 1
+  Beitar Jerusalem\nhttps://www.fotmob.com/matches/aek-larnaca-vs-beitar-je
+ rusalem/23xjvk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: AEK Larnaca vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-5789237@beitar-jerusalem-calendar
+DTSTAMP:20260730T173000Z
+DTSTART:20260730T173000Z
+DTEND:20260730T193000Z
+SUMMARY:Beitar Jerusalem vs AEK Larnaca
+DESCRIPTION:Conference League Qualification\nFinal score: Beitar Jerusalem 
+ 2 - 3 AEK Larnaca\nhttps://www.fotmob.com/matches/aek-larnaca-vs-beitar-je
+ rusalem/23xjvk
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs AEK Larnaca
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-5955334@beitar-jerusalem-calendar
+DTSTAMP:20260806T173000Z
+DTSTART:20260806T173000Z
+DTEND:20260806T193000Z
+SUMMARY:Beitar Jerusalem vs Austria Wien
+DESCRIPTION:Conference League Qualification\nFinal score: Beitar Jerusalem 
+ 1 - 2 Austria Wien\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-aus
+ tria-wien/2qfxxt
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Austria Wien
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-5955364@beitar-jerusalem-calendar
+DTSTAMP:20260813T183000Z
+DTSTART:20260813T183000Z
+DTEND:20260813T203000Z
+SUMMARY:Austria Wien vs Beitar Jerusalem
+DESCRIPTION:Conference League Qualification\nFinal score: Austria Wien 1 - 
+ 2 Beitar Jerusalem\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-aus
+ tria-wien/2qfxxt
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Austria Wien vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-6002819@beitar-jerusalem-calendar
+DTSTAMP:20260817T170000Z
+DTSTART:20260817T170000Z
+DTEND:20260817T190000Z
+SUMMARY:Hapoel Ramat Gan vs Beitar Jerusalem
+DESCRIPTION:Toto Cup Placement Matches\nFinal score: Hapoel Ramat Gan 3 - 3
+  Beitar Jerusalem\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapo
+ el-ramat-gan/27ar4dq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Hapoel Ramat Gan vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015255@beitar-jerusalem-calendar
+DTSTAMP:20260829T173000Z
+DTSTART:20260829T173000Z
+DTEND:20260829T193000Z
+SUMMARY:Beitar Jerusalem vs Maccabi Netanya
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 1 - 4 Maccabi Netany
+ a\nhttps://www.fotmob.com/matches/maccabi-netanya-vs-beitar-jerusalem/tt10
+ 4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Maccabi Netanya
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015252@beitar-jerusalem-calendar
+DTSTAMP:20260903T173000Z
+DTSTART:20260903T173000Z
+DTEND:20260903T193000Z
+SUMMARY:Hapoel Tel Aviv vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Hapoel Tel Aviv 3 - 0 Beitar Jerusale
+ m\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-tel-aviv/2sai
+ eg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Hapoel Tel Aviv vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015267@beitar-jerusalem-calendar
+DTSTAMP:20260907T171500Z
+DTSTART:20260907T171500Z
+DTEND:20260907T191500Z
+SUMMARY:Bnei Sakhnin vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Bnei Sakhnin 0 - 1 Beitar Jerusalem\n
+ https://www.fotmob.com/matches/beitar-jerusalem-vs-bnei-sakhnin/2cxwyg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Bnei Sakhnin vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015268@beitar-jerusalem-calendar
+DTSTAMP:20260915T170000Z
+DTSTART:20260915T170000Z
+DTEND:20260915T190000Z
+SUMMARY:Beitar Jerusalem vs Maccabi Petach Tikva
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 3 - 1 Maccabi Petach
+  Tikva\nhttps://www.fotmob.com/matches/maccabi-petach-tikva-vs-beitar-jeru
+ salem/256x82
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Maccabi Petach Tikva
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015281@beitar-jerusalem-calendar
+DTSTAMP:20260919T173000Z
+DTSTART:20260919T173000Z
+DTEND:20260919T193000Z
+SUMMARY:Beitar Jerusalem vs Hapoel Haifa
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 2 - 1 Hapoel Haifa\n
+ https://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-haifa/28ssq4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Hapoel Haifa
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015283@beitar-jerusalem-calendar
+DTSTAMP:20261011T171500Z
+DTSTART:20261011T171500Z
+DTEND:20261011T191500Z
+SUMMARY:Hapoel Ramat Gan vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Hapoel Ramat Gan 0 - 4 Beitar Jerusal
+ em\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-ramat-gan/27
+ ar4dq
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Hapoel Ramat Gan vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015294@beitar-jerusalem-calendar
+DTSTAMP:20261019T173000Z
+DTSTART:20261019T173000Z
+DTEND:20261019T193000Z
+SUMMARY:Beitar Jerusalem vs Maccabi Tel Aviv
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 0 - 0 Maccabi Tel Av
+ iv\nhttps://www.fotmob.com/matches/maccabi-tel-aviv-vs-beitar-jerusalem/24
+ hfwj
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Maccabi Tel Aviv
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015298@beitar-jerusalem-calendar
+DTSTAMP:20261025T181500Z
+DTSTART:20261025T181500Z
+DTEND:20261025T201500Z
+SUMMARY:Hapoel Petah Tikva vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Hapoel Petah Tikva 0 - 1 Beitar Jerus
+ alem\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-petah-tikv
+ a/2nowfz
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Hapoel Petah Tikva vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015307@beitar-jerusalem-calendar
+DTSTAMP:20261031T130000Z
+DTSTART:20261031T130000Z
+DTEND:20261031T150000Z
+SUMMARY:Beitar Jerusalem vs Hapoel Ironi Kiryat Shmona
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 1 - 1 Hapoel Ironi K
+ iryat Shmona\nhttps://www.fotmob.com/matches/hapoel-ironi-kiryat-shmona-vs
+ -beitar-jerusalem/ve64j
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Hapoel Ironi Kiryat Shmona
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015313@beitar-jerusalem-calendar
+DTSTAMP:20261107T173000Z
+DTSTART:20261107T173000Z
+DTEND:20261107T193000Z
+SUMMARY:Ironi Tiberias vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Ironi Tiberias 1 - 1 Beitar Jerusalem
+ \nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-ironi-tiberias/1xxdgi
+ ka
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Ironi Tiberias vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015320@beitar-jerusalem-calendar
+DTSTAMP:20261128T181500Z
+DTSTART:20261128T181500Z
+DTEND:20261128T201500Z
+SUMMARY:Beitar Jerusalem vs Hapoel Jerusalem FC
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 3 - 1 Hapoel Jerusal
+ em FC\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-jerusalem
+ -fc/1e9b0q1b
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Hapoel Jerusalem FC
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015328@beitar-jerusalem-calendar
+DTSTAMP:20261202T183000Z
+DTSTART:20261202T183000Z
+DTEND:20261202T203000Z
+SUMMARY:Maccabi Haifa vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Maccabi Haifa 2 - 2 Beitar Jerusalem\
+ nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-maccabi-haifa/2sc322
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Maccabi Haifa vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015333@beitar-jerusalem-calendar
+DTSTAMP:20261206T183000Z
+DTSTART:20261206T183000Z
+DTEND:20261206T203000Z
+SUMMARY:Beitar Jerusalem vs Hapoel Beer Sheva
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 0 - 2 Hapoel Beer Sh
+ eva\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-beer-sheva/
+ 2noily
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Hapoel Beer Sheva
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015343@beitar-jerusalem-calendar
+DTSTAMP:20261214T183000Z
+DTSTART:20261214T183000Z
+DTEND:20261214T203000Z
+SUMMARY:Beitar Jerusalem vs Hapoel Tel Aviv
+DESCRIPTION:Ligat ha'Al\nFinal score: Beitar Jerusalem 1 - 0 Hapoel Tel Avi
+ v\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs-hapoel-tel-aviv/2sai
+ eg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Hapoel Tel Aviv
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015346@beitar-jerusalem-calendar
+DTSTAMP:20261219T173000Z
+DTSTART:20261219T173000Z
+DTEND:20261219T193000Z
+SUMMARY:Maccabi Netanya vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nFinal score: Maccabi Netanya 3 - 1 Beitar Jerusale
+ m\nhttps://www.fotmob.com/matches/maccabi-netanya-vs-beitar-jerusalem/tt10
+ 4
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Maccabi Netanya vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-6534021@beitar-jerusalem-calendar
+DTSTAMP:20261226T170000Z
+DTSTART:20261226T170000Z
+DTEND:20261226T190000Z
+SUMMARY:Beitar Jerusalem vs FC Ashdod
+DESCRIPTION:Cup\nhttps://www.fotmob.com/matches/fc-ashdod-vs-beitar-jerusal
+ em/1pj5ep
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs FC Ashdod
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015358@beitar-jerusalem-calendar
+DTSTAMP:20261229T180000Z
+DTSTART:20261229T180000Z
+DTEND:20261229T200000Z
+SUMMARY:Beitar Jerusalem vs Bnei Sakhnin
+DESCRIPTION:Ligat ha'Al\nhttps://www.fotmob.com/matches/beitar-jerusalem-vs
+ -bnei-sakhnin/2cxwyg
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Beitar Jerusalem vs Bnei Sakhnin
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:fotmob-1000015359@beitar-jerusalem-calendar
+DTSTAMP:20270102T173000Z
+DTSTART:20270102T173000Z
+DTEND:20270102T193000Z
+SUMMARY:Maccabi Petach Tikva vs Beitar Jerusalem
+DESCRIPTION:Ligat ha'Al\nhttps://www.fotmob.com/matches/maccabi-petach-tikv
+ a-vs-beitar-jerusalem/256x82
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:In 2 days: Maccabi Petach Tikva vs Beitar Jerusalem
+TRIGGER:-P2D
+END:VALARM
+END:VEVENT
+END:VCALENDAR
